@@ -1,0 +1,13 @@
+{
+  "module_name": "lcd-16x2",
+  "namespace": "grantdev",
+  "language": "python",
+  "resource_type": "component",
+  "resource_subtype": "generic",
+  "model_name": "lcd-16x2",
+  "enable_cloud_build": true,
+  "initialize_git": false,
+  "generator_version": "0.1.0",
+  "generated_on": "2025-10-06T22:17:39.711345Z",
+  "module_readme_link": "README.md"
+}

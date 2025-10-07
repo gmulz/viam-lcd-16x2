@@ -1,0 +1,7 @@
+
+viam-sdk==0.56.0
+
+typing-extensions
+lcd1602gpio
+RPi.GPIO
+numpy
